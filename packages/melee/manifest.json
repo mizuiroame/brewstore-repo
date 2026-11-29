@@ -5,13 +5,13 @@
       "title": "Super Smash Bros. Melee",
       "author": "Prlxd",
       "description": "Super Smash Bros. Melee port for Switch 2. Requires your own NTSC 1.02 ISO.",
-      "version": "v0.9a",
+      "version": "v0.9.5",
       "url": "https://github.com/Prlxd/melee-switch2-port",
       "release": "latest",
       "asset": "melee-switch2-port.nro",
       "target": "sdmc:/switch",
-      "sha256": "974ca086463b3ed91252f211dfe397c070ac52748a75e36bbdc55d88c358d583",
-      "published": 1795123357
+      "sha256": "ba28919a378dcb2e2d9eb929ef076ea21083c6733faca3ce413a17285e08d41c",
+      "published": 1795886828
     }
   ]
 }

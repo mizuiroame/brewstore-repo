@@ -5,12 +5,12 @@
       "title": "Donkey Kong Country 3",
       "author": "Souldbminer, elliottate",
       "description": "Donkey Kong Country 3 recompilation.",
-      "version": "0.0.5-2",
+      "version": "0.0.5.1",
       "url": "https://github.com/souldbminerr/DKC3Recomp-NX",
       "release": "latest",
       "asset": "",
-      "sha256": "8872589235d797b5e690c6e99da43fefdad7b592e9fd441538798571e139ea6a",
-      "published": 1795643063
+      "sha256": "29e95ce8a3a8339bf20b77fd87d9900c1049c9b30b1d923a21e565f6f33a84e5",
+      "published": 1795909084
     }
   ]
 }

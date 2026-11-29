@@ -6,13 +6,13 @@
       "author": "Rodpad",
       "description": "NES emulator for Switch 2 with Nestopia UE and QuickNES cores.",
       "icon": "https://raw.githubusercontent.com/Rodpad/SW2NES/main/hbmenu/sw2nes.jpg",
-      "version": "v2.15.1",
+      "version": "v2.16.0-experimental.1",
       "url": "https://github.com/Rodpad/SW2NES",
       "release": "latest",
       "asset": "sw2nes.nro",
       "target": "sdmc:/switch/sw2nes",
-      "sha256": "2a1def088f96ad7abbcfaace6348c52466910cb4230c67af6efded658960e8b0",
-      "published": 1795825703
+      "sha256": "e47c04fc7a9a39065e79a795f133bcce44e486dda8d317834cae70346cbec40c",
+      "published": 1795892343
     }
   ]
 }
