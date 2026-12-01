@@ -6,14 +6,14 @@
       "author": "Prlxd",
       "description": "Phantasy Star Portable 2 Infinity native port. Requires your own English-patched ISO and PSP fonts.",
       "icon": "https://raw.githubusercontent.com/Prlxd/psp2i-switch2-port/main/docs/screenshot.jpg",
-      "version": "v0.9.4",
+      "version": "v0.9.5",
       "url": "https://github.com/Prlxd/psp2i-switch2-port",
       "release": "latest",
       "asset": "psp2i.nro",
       "target": "sdmc:/switch/psp2i",
       "marker": "sdmc:/switch/psp2i/psp2i.nro",
-      "sha256": "1404aeb9f16e25deacdafc2bab329c6e2eba394da917c77df8f6dfd894d8c04c",
-      "published": 1795882207
+      "sha256": "e0db63402afb22ac0534e6c54964585b38ed50c4f2c0d5158cd1b8df634f9882",
+      "published": 1796072443
     }
   ]
 }
