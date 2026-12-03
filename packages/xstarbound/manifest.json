@@ -5,14 +5,14 @@
       "title": "xStarbound",
       "author": "Sergalicious",
       "description": "Starbound port for Switch 2.",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "url": "https://github.com/Sergaliciousnes/xStarbound-Switch2",
       "release": "latest",
       "asset": "",
       "marker": "sdmc:/switch/xstarbound/xStarbound.nro",
       "stripPrefix": "switch/xstarbound/",
-      "sha256": "6e940e8827615b978665d5bb2bf6306468d0d541d93fcf5ccad1329d6bed7e7a",
-      "published": 1795643869
+      "sha256": "5f3f4a374c3e94cbd44e11238a8e250bcba4675e32206eb1b600f82d1f54e6b5",
+      "published": 1796250808
     }
   ]
 }

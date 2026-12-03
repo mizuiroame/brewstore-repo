@@ -5,12 +5,12 @@
       "title": "Checkpoint",
       "author": "wowilookgood, FlagBrew",
       "description": "Save manager for Switch games.",
-      "version": "v5.3.0-switch2-1",
+      "version": "v5.3.0-switch2-2",
       "url": "https://github.com/wowilookgood/Checkpoint",
       "release": "latest",
       "asset": "",
-      "sha256": "aa11bf9567b5469bd8a2479e2060c8be1c4beb3f82cb4370233f68e5cab58fc2",
-      "published": 1794619420
+      "sha256": "febbf4b7db74664a63b99ceafc900f1b419ab61c58652ca1a2ce6f63df860dfe",
+      "published": 1796222857
     }
   ]
 }

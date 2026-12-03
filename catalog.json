@@ -21,15 +21,15 @@
       "title": "Angry Birds Reloaded",
       "author": "githubuser77777",
       "description": "Angry Birds Reloaded port for Switch 2.",
-      "version": "1.0.2",
+      "version": "1.0.0-v4.8",
       "url": "https://github.com/githubuser77777/abreloaded_nx2",
       "asset": "abreloaded_nx.nro",
       "target": "sdmc:/switch/abreloaded",
-      "sha256": "9f276f2ab731a15db118ffd46d79b1086dd4f1dd7376ddabc95df1e4ee63e482",
-      "published": 1795074761,
-      "release_tag": "1.0.2",
-      "download_url": "https://github.com/githubuser77777/abreloaded_nx2/releases/download/1.0.2/abreloaded_nx.nro",
-      "size": 18048453
+      "sha256": "98c308819a7f9a1927131492b28a864d4d87a6ab9af0bb344d59ced30c46ca84",
+      "published": 1796272485,
+      "release_tag": "1.0.0-v4.8",
+      "download_url": "https://github.com/githubuser77777/abreloaded_nx2/releases/download/1.0.0-v4.8/abreloaded_nx.nro",
+      "size": 18085317
     },
     {
       "name": "akira",
@@ -130,14 +130,14 @@
       "title": "Checkpoint",
       "author": "wowilookgood, FlagBrew",
       "description": "Save manager for Switch games.",
-      "version": "v5.3.0-switch2-1",
+      "version": "v5.3.0-switch2-2",
       "url": "https://github.com/wowilookgood/Checkpoint",
       "asset": "Checkpoint-hen.nro",
-      "sha256": "aa11bf9567b5469bd8a2479e2060c8be1c4beb3f82cb4370233f68e5cab58fc2",
-      "published": 1794619420,
-      "release_tag": "v5.3.0-switch2-1",
-      "download_url": "https://github.com/wowilookgood/Checkpoint/releases/download/v5.3.0-switch2-1/Checkpoint-hen.nro",
-      "size": 21280085
+      "sha256": "febbf4b7db74664a63b99ceafc900f1b419ab61c58652ca1a2ce6f63df860dfe",
+      "published": 1796222857,
+      "release_tag": "v5.3.0-switch2-2",
+      "download_url": "https://github.com/wowilookgood/Checkpoint/releases/download/v5.3.0-switch2-2/Checkpoint-hen.nro",
+      "size": 21362261
     },
     {
       "name": "chromium-nx",
@@ -736,16 +736,16 @@
       "author": "Prlxd",
       "description": "Phantasy Star Portable 2 Infinity native port. Requires your own English-patched ISO and PSP fonts.",
       "icon": "https://raw.githubusercontent.com/Prlxd/psp2i-switch2-port/main/docs/screenshot.jpg",
-      "version": "v0.9.5",
+      "version": "v0.9.8",
       "url": "https://github.com/Prlxd/psp2i-switch2-port",
       "asset": "psp2i.nro",
       "target": "sdmc:/switch/psp2i",
       "marker": "sdmc:/switch/psp2i/psp2i.nro",
-      "sha256": "e0db63402afb22ac0534e6c54964585b38ed50c4f2c0d5158cd1b8df634f9882",
-      "published": 1796072443,
-      "release_tag": "v0.9.5",
-      "download_url": "https://github.com/Prlxd/psp2i-switch2-port/releases/download/v0.9.5/psp2i.nro",
-      "size": 112110320
+      "sha256": "47b0845b98f1a50949ee4f810a13790dee4a9d9578eb01ec00317f4bcaffbf51",
+      "published": 1796253054,
+      "release_tag": "v0.9.8",
+      "download_url": "https://github.com/Prlxd/psp2i-switch2-port/releases/download/v0.9.8/psp2i.nro",
+      "size": 112130800
     },
     {
       "name": "retroarch",
@@ -1046,16 +1046,16 @@
       "title": "xStarbound",
       "author": "Sergalicious",
       "description": "Starbound port for Switch 2.",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "url": "https://github.com/Sergaliciousnes/xStarbound-Switch2",
-      "asset": "xStarbound-Switch2-v1.0.4.zip",
+      "asset": "xStarbound-Switch2-v1.0.5.zip",
       "marker": "sdmc:/switch/xstarbound/xStarbound.nro",
       "stripPrefix": "switch/xstarbound/",
-      "sha256": "6e940e8827615b978665d5bb2bf6306468d0d541d93fcf5ccad1329d6bed7e7a",
-      "published": 1795643869,
-      "release_tag": "switch2-v1.0.4",
-      "download_url": "https://github.com/Sergaliciousnes/xStarbound-Switch2/releases/download/switch2-v1.0.4/xStarbound-Switch2-v1.0.4.zip",
-      "size": 29590044
+      "sha256": "5f3f4a374c3e94cbd44e11238a8e250bcba4675e32206eb1b600f82d1f54e6b5",
+      "published": 1796250808,
+      "release_tag": "switch2-v1.0.5",
+      "download_url": "https://github.com/Sergaliciousnes/xStarbound-Switch2/releases/download/switch2-v1.0.5/xStarbound-Switch2-v1.0.5.zip",
+      "size": 29591019
     }
   ]
 }
