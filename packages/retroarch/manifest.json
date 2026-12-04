@@ -5,14 +5,14 @@
       "title": "RetroArch",
       "author": "NerdsMcGee, libretro",
       "description": "RetroArch multi-system emulator frontend.",
-      "version": "0.5.1",
+      "version": "0.5.4",
       "url": "https://github.com/NerdsMcGee/retroarch-s2",
       "release": "latest",
       "asset": "",
       "target": "sdmc:/",
       "marker": "sdmc:/switch/retroarch/retroarch_switch.nro",
-      "sha256": "ffb4647be2f150c464fe7a7a34ee278c71d511185790394922c7971b805f9ea5",
-      "published": 1795651645,
+      "sha256": "2099f0acae313cf1665bff342f8bf6b578c64eb331358e9af76afb5c47db0129",
+      "published": 1796362950,
       "allowUnsafeTarget": true
     }
   ]
