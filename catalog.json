@@ -98,16 +98,16 @@
       "title": "Brewstore",
       "author": "HerXayah",
       "description": "Homebrew store for Nintendo Switch 2.",
-      "version": "1.4.0",
+      "version": "1.4.1",
       "url": "https://github.com/HerXayah/brewstore",
       "asset": "brewstore.nro",
       "target": "sdmc:/switch",
       "marker": "sdmc:/switch/brewstore.nro",
-      "sha256": "8a76c768d0ddb31cfbbf087a9034581d3cf83d2698bb0bb7cc49428905075dcd",
-      "published": 1796172239,
-      "release_tag": "1.4.0",
-      "download_url": "https://github.com/HerXayah/brewstore/releases/download/1.4.0/brewstore.nro",
-      "size": 1004582
+      "sha256": "d9ad323740e1fb9132cdc2a94af92a0adc4f3cbca4cddd7ebe7aa1599772fbb2",
+      "published": 1796475214,
+      "release_tag": "1.4.1",
+      "download_url": "https://github.com/HerXayah/brewstore/releases/download/1.4.1/brewstore.nro",
+      "size": 1020966
     },
     {
       "name": "cemu",
