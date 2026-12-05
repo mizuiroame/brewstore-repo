@@ -5,15 +5,15 @@
       "title": "FTPD Plugin",
       "author": "NerdsMcGee",
       "description": "FTP server plugin for kaiHEN.",
-      "version": "v1.1.0",
+      "version": "v1.1.1",
       "url": "https://github.com/NerdsMcGee/kaihen-ftpd-plugin",
       "release": "latest",
       "asset": "",
       "target": "sdmc:/",
       "marker": "sdmc:/kaihen/plugins/ftpd.nso",
       "shortcut": false,
-      "sha256": "ac360f9ae201435c8d0bd07cbb43719cbe7b974e2f200b99d50978e123834785",
-      "published": 1796410495,
+      "sha256": "9c1fa75fb5192502ce8365c0c5bfbaf64c707be2a67531116a8f31944149a841",
+      "published": 1796451678,
       "allowUnsafeTarget": true
     }
   ]
