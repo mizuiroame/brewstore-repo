@@ -6,13 +6,13 @@
       "author": "Rodpad",
       "description": "PlayStation 2 emulator for Switch 2 based on OunceSX2. Needs your own PS2 BIOS in /bios/ps2 and games in /roms/ps2.",
       "icon": "https://raw.githubusercontent.com/Rodpad/SW2PS2/main/sw2ps2.jpg",
-      "version": "v1.8.1-experimental.3",
+      "version": "v1.8.1",
       "url": "https://github.com/Rodpad/SW2PS2",
       "release": "latest",
       "asset": "sw2ps2.nro",
       "target": "sdmc:/switch/sw2ps2",
-      "sha256": "0f32d3f63267ff1100e90408db7a93c23a309df62436f9037c953f3b637f10c2",
-      "published": 1796393208
+      "sha256": "b6852203a8e36000e33dfdf9f2b92d72f7ffdc44886e39b4caadd8f9a0a225f7",
+      "published": 1796550442
     }
   ]
 }

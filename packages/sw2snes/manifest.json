@@ -6,13 +6,13 @@
       "author": "Rodpad",
       "description": "SNES emulator for Switch 2 based on Snes9x.",
       "icon": "https://raw.githubusercontent.com/Rodpad/SW2SNES/main/sw2snes.jpg",
-      "version": "v1.6.1-experimental.13",
+      "version": "v1.6.1",
       "url": "https://github.com/Rodpad/SW2SNES",
       "release": "latest",
       "asset": "sw2snes.nro",
       "target": "sdmc:/switch/sw2snes",
-      "sha256": "11bcf5fc5d9ee1c46d9a2ea34b1442196a3c0352c0799a26fbd8e6b9bd7c7cb5",
-      "published": 1796395822
+      "sha256": "1a54efd58bdda2438ec7dacde8524908b66b751973c8944917ba782edc932d15",
+      "published": 1796550440
     }
   ]
 }

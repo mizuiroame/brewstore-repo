@@ -5,12 +5,12 @@
       "title": "pokeplatinum",
       "author": "cybervisi0n",
       "description": "Pokémon Platinum decompilation port.",
-      "version": "v0.2.5",
+      "version": "v0.2.6",
       "url": "https://github.com/cybervisi0n/pokeplatinum",
       "release": "latest",
       "asset": "release_ounce.zip",
-      "sha256": "d36667765c45790633e9270cbe11aa9007f67eff5a3521734e911442a497fb4b",
-      "published": 1795833419
+      "sha256": "293a0d5375582a5fa440d66008d9d358937214d5040123d5b62bc1ca6e257002",
+      "published": 1796572435
     }
   ]
 }
