@@ -5,12 +5,12 @@
       "title": "KaiTube",
       "author": "Sank-kab",
       "description": "YouTube client for Switch 2.",
-      "version": "v1.0.0",
+      "version": "v1.1.0",
       "url": "https://github.com/Sank-kab/KaiTube",
       "release": "latest",
       "asset": "",
-      "sha256": "ff9728acb7a95ff6c993233ff8dfd96b479ae034c9f3ca4b80bac548ab6ff2fa",
-      "published": 1796526711,
+      "sha256": "8aa45ff83e31f891db2d9132a959fb053fe99e79c785c37579eeede8e74057aa",
+      "published": 1796671247,
       "prerelease": true
     }
   ]
