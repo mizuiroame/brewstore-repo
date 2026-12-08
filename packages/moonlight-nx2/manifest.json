@@ -5,13 +5,13 @@
       "title": "Moonlight",
       "author": "Azkali",
       "description": "Moonlight game-streaming client for Switch 2.",
-      "version": "v1.2.2",
+      "version": "v1.2.3",
       "url": "https://gitlab.com/Azkali/moonlight-nx2",
       "release": "latest",
       "asset": "",
       "target": "sdmc:/switch/moonlight-nx2",
-      "sha256": "d42ad4a423ac7458ef3def3d952a0a1ffe9fc662590c117fc412da780a13cd59",
-      "published": 1796575550
+      "sha256": "3b083ded76a642a3db0af05f7db3265fb0ca6679ee388a233d1d01d4f656ebc3",
+      "published": 1796712962
     }
   ]
 }
