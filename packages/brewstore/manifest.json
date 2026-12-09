@@ -5,14 +5,14 @@
       "title": "Brewstore",
       "author": "HerXayah",
       "description": "Homebrew store for Nintendo Switch 2.",
-      "version": "1.5.0",
+      "version": "1.5.2",
       "url": "https://github.com/HerXayah/brewstore",
       "release": "latest",
       "asset": "brewstore.nro",
       "target": "sdmc:/switch",
       "marker": "sdmc:/switch/brewstore.nro",
-      "sha256": "4d5806db8f052c04b5bd7af5af497aceaaf0450b3e642522f3c16c9fc550cb5c",
-      "published": 1796684700
+      "sha256": "be0a142aa170cf6c7eb2852ba4196ab69afe66e833c9595859d1c0b26234422a",
+      "published": 1796751701
     }
   ]
 }
