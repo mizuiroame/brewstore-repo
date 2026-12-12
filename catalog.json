@@ -721,14 +721,14 @@
       "title": "pokeplatinum",
       "author": "cybervisi0n",
       "description": "Pokémon Platinum decompilation port.",
-      "version": "v0.2.7",
+      "version": "v0.2.8",
       "url": "https://github.com/cybervisi0n/pokeplatinum",
       "asset": "release_ounce.zip",
-      "sha256": "9be84beed15d70f10bdebeace2d766b167e9eaf1651d7cabe0c6cd177ac55c88",
-      "published": 1796951848,
-      "release_tag": "v0.2.7",
-      "download_url": "https://github.com/cybervisi0n/pokeplatinum/releases/download/v0.2.7/release_ounce.zip",
-      "size": 9879231
+      "sha256": "a6c779d6e45f166667ad68b8a59f19bd4509b76428d652810d5ef9e22c4452d3",
+      "published": 1797035324,
+      "release_tag": "v0.2.8",
+      "download_url": "https://github.com/cybervisi0n/pokeplatinum/releases/download/v0.2.8/release_ounce.zip",
+      "size": 9878471
     },
     {
       "name": "psp2i",
