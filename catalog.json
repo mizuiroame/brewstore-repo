@@ -36,14 +36,14 @@
       "title": "Chiaki-ng/Akira",
       "author": "xlanor, streetpea, kkwong, and others",
       "description": "Chiaki-ng remote streaming client.",
-      "version": "v1.0.8",
+      "version": "v1.0.9",
       "url": "https://github.com/chiaki-ng/akira-ounce",
-      "sha256": "8d51274bf8534bc89aff09abdcfbe423acfcd04033e65d1a0fbd7a726eca0484",
-      "published": 1796941665,
-      "release_tag": "v1.0.8",
+      "sha256": "0072adb5060f145304b8aa74123a09447e36f07e57cdfb0ed7ccdfde7beb1f27",
+      "published": 1797246961,
+      "release_tag": "v1.0.9",
       "asset": "akira.nro",
-      "download_url": "https://github.com/chiaki-ng/akira-ounce/releases/download/v1.0.8/akira.nro",
-      "size": 23228428
+      "download_url": "https://github.com/chiaki-ng/akira-ounce/releases/download/v1.0.9/akira.nro",
+      "size": 23479012
     },
     {
       "name": "bad-apple",
