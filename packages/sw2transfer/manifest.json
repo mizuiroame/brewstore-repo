@@ -6,13 +6,13 @@
       "author": "Rodpad",
       "description": "Multi-connection file transfer and file management server for Switch 2, used from a web browser.",
       "icon": "https://raw.githubusercontent.com/Rodpad/SW2Transfer/main/sw2transfer.jpg",
-      "version": "v2.2.1",
+      "version": "v2.2.2",
       "url": "https://github.com/Rodpad/SW2Transfer",
       "release": "latest",
       "asset": "sw2transfer.nro",
       "target": "sdmc:/switch/sw2transfer",
-      "sha256": "99c22631e1f8ef1e8fd293dcf74eca5ed9dd1d41a28ed51ae379c1337ec9c462",
-      "published": 1796941157
+      "sha256": "970a3f876fc17b45c1164e82679a635225f2fc49ded02c2fa967c531de51d1c8",
+      "published": 1797417815
     }
   ]
 }
