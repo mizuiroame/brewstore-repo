@@ -637,16 +637,16 @@
       "author": "venustrikes",
       "description": "Transfer files between your PC and the Switch 2 SD card over USB with MTP.",
       "icon": "https://raw.githubusercontent.com/venustrikes/ouncemtp/main/icon.jpg",
-      "version": "v1.0.0",
+      "version": "v1.1.0",
       "url": "https://github.com/venustrikes/ouncemtp",
       "asset": "ouncemtp.nro",
       "target": "sdmc:/switch",
       "marker": "sdmc:/switch/ouncemtp.nro",
-      "sha256": "7b4ffab4396f6d94f9832f8301ccf3dff5fdf20ae3f8c0ff6e91a04a58acab17",
-      "published": 1794925255,
-      "release_tag": "v1.0.0",
-      "download_url": "https://github.com/venustrikes/ouncemtp/releases/download/v1.0.0/ouncemtp.nro",
-      "size": 485320
+      "sha256": "924301187a8a6adc129cc1401cc440077cd35d036453a418bc46639260c596d8",
+      "published": 1797507985,
+      "release_tag": "v1.1.0",
+      "download_url": "https://github.com/venustrikes/ouncemtp/releases/download/v1.1.0/ouncemtp.nro",
+      "size": 489416
     },
     {
       "name": "ouncerpc",
