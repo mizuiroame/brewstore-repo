@@ -885,17 +885,17 @@
       "author": "NaGaa95",
       "description": "Homebrew menu replacement for Switch 2.",
       "icon": "https://raw.githubusercontent.com/NaGaa95/sphaira/master/assets/icon.jpg",
-      "version": "1.1.4",
+      "version": "1.1.5",
       "url": "https://github.com/NaGaa95/sphaira",
       "asset": "sphaira.zip",
       "target": "sdmc:/switch/sphaira",
       "stripPrefix": "nx2/switch/sphaira/",
       "marker": "sdmc:/switch/sphaira/sphaira.nro",
-      "sha256": "1f136a006a60877e5cbf08fe787548ca2c4c980e3cd77fda2b58526fb3c5b528",
-      "published": 1797429179,
-      "release_tag": "1.1.4",
-      "download_url": "https://github.com/NaGaa95/sphaira/releases/download/1.1.4/sphaira.zip",
-      "size": 8943290
+      "sha256": "0d0ba4af8d279faf4719e17892692bb1a3e25ed85ab580638d05f0919d1af926",
+      "published": 1797871826,
+      "release_tag": "1.1.5",
+      "download_url": "https://github.com/NaGaa95/sphaira/releases/download/1.1.5/sphaira.zip",
+      "size": 9024840
     },
     {
       "name": "srb2",
