@@ -6,14 +6,14 @@
       "author": "NoelleTGS",
       "description": "Unofficial osu!lazer port for Switch 2.",
       "icon": "https://raw.githubusercontent.com/NoelleTGS/ounsu/main/console/osu-game/icon.jpg",
-      "version": "2026.1117.0",
+      "version": "2026.1223.0",
       "url": "https://github.com/NoelleTGS/ounsu",
       "release": "latest",
-      "asset": "ounsu-2026.1117.0.zip",
+      "asset": "ounsu-2026.1223.0.zip",
       "target": "sdmc:/switch/ounsu",
       "marker": "sdmc:/switch/ounsu/ounsu.nro",
-      "sha256": "f8ee9fdbb015dd516141382b25f6dd3a2d82c26119f6a92f2156b55eec169f8d",
-      "published": 1794945064,
+      "sha256": "457c63ea7ae6dfe9e295269d16df60fd25a525abcf855f532a41d4e054bdf399",
+      "published": 1798075308,
       "stripPrefix": "switch/ounsu/",
       "assetTemplate": "ounsu-{release_tag}.zip"
     }

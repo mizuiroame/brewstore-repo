@@ -5,14 +5,14 @@
       "title": "OpenBLOPS-NX",
       "author": "HDErick, NaGaa95",
       "description": "Call of Duty: Black Ops reconstruction for Switch 2. Campaign, multiplayer and zombies; requires your own PC game data.",
-      "version": "1.1.1",
+      "version": "1.2.0",
       "url": "https://github.com/HDErick/OpenBLOPS-NX",
       "release": "latest",
       "asset": "OpenBLOPS-NX2.zip",
       "target": "sdmc:/switch/OpenBLOPS-NX2",
       "marker": "sdmc:/switch/OpenBLOPS-NX2/OpenBLOPS-NX2.nro",
-      "sha256": "93736798fe23606f8a04412dc154b4d24e9054f5410ae05b54302159b2493d9b",
-      "published": 1796077896,
+      "sha256": "609429104ee1801e1ed4e9eb64d646610efe2439966cfe5d601db4d272b75e43",
+      "published": 1798069826,
       "stripPrefix": "switch/OpenBLOPS-NX2/"
     }
   ]
