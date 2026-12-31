@@ -5,11 +5,11 @@
       "title": "Chiaki-ng/Akira",
       "author": "xlanor, streetpea, kkwong, and others",
       "description": "Chiaki-ng remote streaming client.",
-      "version": "v1.2.0",
+      "version": "v1.3.0-rc.2",
       "url": "https://github.com/chiaki-ng/akira-ounce",
       "release": "latest",
-      "sha256": "2208e5e2f2fa12611c0c55e700a7c5078ecda5ace317d1046cf8082b0e0381c0",
-      "published": 1798196179
+      "sha256": "561769ba17d443805a76662ea839202b5d2d93c70eeccf80fcf0db5d5a9ef1b5",
+      "published": 1798726066
     }
   ]
 }
